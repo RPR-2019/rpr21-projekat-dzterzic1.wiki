@@ -30,9 +30,10 @@ Odgovor: Placanje necemo raditi u sklopu aplikacije. Potrebno je samo izvjestaj 
 
 8. Ukoliko u ranijem dijelu intervjua niste eksplicitno naveli koje podatke želite da aplikacija pohranjuje u bazu podataka, molim Vas da to sada učinite, kako ne bi došlo do neprijatnih iznenađenja. Ukoliko neki podaci trebaju biti grupisani, navedite koji su to. Ukoliko postoje određeni formati (template) koji želite da se koriste za pohranu podataka molim Vas detaljno ih opišite i/ili dostavite u prilogu fotografije/primjerke istih, ukoliko je moguće. Dodatna napomena: u ovom dijelu trebate biti što detaljniji, npr. odgovor “Treba čuvati podatke o uposlenicima” nije dovoljno precizan, nego je potrebno navesti i koji su to podaci o uposlenicima koji su Vam relevantni.
 
-Odgovor: Podaci se trebaju cuvati za svakog klijenta. Klijent moze biti fizicko ili pravno lice. 
+Odgovor: Podaci se trebaju cuvati za svakog klijenta. Klijent moze biti fizicko ili pravno lice. Za fizicko lice je potrebno cuvati sljedece podatke: Ime i prezime, JMBG, adresa stanovanja, vozila koja fizicko lice posjeduje(Marka, serija, tip, gorivo, ekoloska kategorija). Za pravno lice je potrebno cuvati sljedece podatke: Naziv, ID broj, adresa pravnog lica, vozila koje pravno lice posjeduje. O tehnickim pregledima je potrebno voditi evidenciju kada su se desili i potrebno je dopustiti da se moze napisati lista stavki za neki tehnicki pregled te rezultat u vidu izvjestaja koji treba sadrzavati listu stavki koje osoblje napise.
 
 9. Ukoliko postoje dodatni zahtjevi/ograničenja vezani za funkcionalnosti aplikacije, a koji nisu eksplicitno navedeni u ranijem dijelu intervjua, molim Vas navedite ih i ukratko opišite, u cilju što boljeg ostvarenja Vaše vizije.
 
+Odgovor: Sve je navedeno.
 
 
